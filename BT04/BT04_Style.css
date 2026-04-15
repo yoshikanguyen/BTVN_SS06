@@ -1,0 +1,64 @@
+/* SS06_BT04_Nguyễn Bình Lam Nghi */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 5px;
+}
+
+.navbar {
+  display: inline;
+}
+
+.body {
+  margin: 5px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.menu {
+  border: 1.5px solid rgb(162, 162, 162);
+  display: inline-block;
+  background-color: rgb(232, 232, 232);
+  margin: 10px;
+  width: 30%;
+  height: 60vh;
+}
+
+#chuyenmuc {
+  padding-left: 10%;
+}
+
+#chuyenmuc_detail {
+  padding-left: 10%;
+}
+
+.post {
+  display: inline-block;
+  position: relative;
+  margin: 10px;
+  width: 70%;
+}
+
+.post:nth-child(1) {
+  border-bottom: 1px solid gray;
+}
+
+.post:nth-child(2) {
+  border-bottom: 1px solid gray;
+}
+
+footer {
+  text-align: center;
+  background-color: rgb(77, 77, 77);
+  color: white;
+  padding: 5px;
+}

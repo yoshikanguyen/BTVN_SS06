@@ -1,0 +1,37 @@
+/* SS06_BT01_Nguyễn Bình Lam Nghi */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+header {
+  text-decoration: none;
+  color: white;
+  background-color: rgb(68, 174, 255);
+}
+
+#a {
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+}
+
+.body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  }
+
+#img {
+  border-radius: 50%;
+}
+
+.footer {
+  background-color: rgb(227, 227, 227);
+  align-content: center;
+  height: 40px;
+}
